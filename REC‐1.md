@@ -1,4 +1,3 @@
-## REC-1 
 - LOC-11 - 74430 linhas modificadas
 ```bash
 Commit: 9b5b0fa2b5e7e1774548e0afc2d35f2a69aeb904 - 33 files changed, 107 insertions(+), 10666 deletions(-)
