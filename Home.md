@@ -1,4 +1,4 @@
-- [Requisitos(./Requisitos)
+- [Requisitos](./Requisitos)
 - [Requisitos-Funcionais](./Requisitos-Funcionais)
 - [Requisitos-Não-Funcionais](./Requisitos-Não-Funcionais)
-- [REC-1](./REC-1)
+- [REC-1](./REC‐1)
