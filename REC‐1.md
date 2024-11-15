@@ -22,9 +22,18 @@ Commit: 8fd4dcd48aa2faac2942fbeeff79952e878c713b - 3 files changed, 17 insertion
 Commit: 2ac069c94e5d56c43290a337c08bf93ec14b8863 - 1 file changed, 3 insertions(+), 1 deletion(-)
 Commit: e1b21ed280c1885101f1df924233e521328e2b74 - 25 files changed, 481 insertions(+)
 ```
-LOC-12 - 0 linhas modificadas
+LOC-12 - 68509 linhas modificadas
 ```bash
-
+Commit: e13963813e6a11aa2135ce9c23899d03128fa11c - 1 file changed, 3 insertions(+), 2 deletions(-)
+Commit: 2aaaa62c639e9abf3b3e0ebd10e52fb221e8151e - 1 file changed, 3 insertions(+), 2 deletions(-)
+Commit: 23ac70de1fc936a4b420ce9638627291c17cc9ad - 7 files changed, 35 insertions(+), 43 deletions(-)
+Commit: 0d5bf8e7ed604d29b497b6ef030c019c03e733e8 - 6 files changed, 153 insertions(+), 88 deletions(-)
+Commit: 116b404f86954144b35801031f7bd47bb6f17a8e - 3 files changed, 100 insertions(+), 66 deletions(-)
+Commit: 0ad8dd5c5a92c498e8b907bf94e6dbd37ca805f8 - 7 files changed, 40 insertions(+), 17 deletions(-)
+Commit: 2df1d42b4e1c31682392b99f629042398fd34534 - 104 files changed, 1152 insertions(+), 66612 deletions(-)
+Commit: c5ac3e352a268d7a3fda28881861789efe13d765 - 1 file changed, 27 insertions(+)
+Commit: 4a81cdcb33aabb9340ac44623556ee226b32e703 - 4 files changed, 40 insertions(+), 5 deletions(-)
+Commit: eb43cc30e34c50a6adb50f3db222756e414038a1 - 4 files changed, 92 insertions(+), 29 deletions(-)
 ```
 LOC-24 - 78191 linhas modificadas
 ```bash
@@ -37,9 +46,14 @@ Commit: caa9834fcfa8c8d41805f8b593f4be29cb53d648 - 11 files changed, 16850 inser
 Commit: 85b932eea3ceadb27c73cd8b502459cd7d245aee - 32 files changed, 10553 insertions(+), 52 deletions(-)
 Commit: 7bd67e25f052a0e46062272780ffeca330dd8fe2 - 37 files changed, 22278 insertions(+), 54 deletions(-)
 ```
-LOC-25 - 0 linhas modificadas
+LOC-25 - 398990 linhas modificadas
 ```bash
-
+Commit: 6713524ed2dc989a02219d82159afd0b588e98dc - 134 files changed, 44549 insertions(+), 187680 deletions(-)
+Commit: 0d018b3496a5e76f96221d0b952ba91195cb027d - 163 files changed, 44197 insertions(+), 122180 deletions(-)
+Commit: 99197781f8130ba9f781c6046e666fdf86e74971 - 4 files changed, 30 insertions(+), 9 deletions(-)
+Commit: 122bdfcb91e23f039fcd1261299e24dec8bc9010 - 3 files changed, 93 insertions(+), 158 deletions(-)
+Commit: b8ef1800a0186770f79d7ec24647134baa72c653 - 3 files changed, 7 insertions(+), 8 deletions(-)
+Commit: 8a388c2b113f796577b83324f75c8a606cb4e794 - 2 files changed, 77 insertions(+), 2 deletions(-)
 ```
 LOC-26 - 27467 linhas modificadas
 ```bash
@@ -49,9 +63,13 @@ Commit: 9eddd723e147517cc9077fb8e6f8fbbf6a66abe0 - 1 file changed, 41 deletions(
 Commit: e8cb0926ff6e0758c5856697a82683c4335d6b82 - 5 files changed, 47 insertions(+), 31 deletions(-)
 Commit: 42d803019d590ef5f0c8101e0edb7c81c6b9f8e7 - 13 files changed, 5273 insertions(+), 19 deletions(-)
 ```
-LOC-27 - 0 linhas modificadas
+LOC-27 - 202 linhas modificadas
 ```bash
-
+Commit: af52f6ff5bb142deb45b4af015efb1f31274930b - 2 files changed, 18 insertions(+)
+Commit: a0ea7440beaf0222f6f4a449fb3018e4cfab49d6 - 2 files changed, 18 insertions(+)
+Commit: d856533bb98770c8440257a2dc3f720017d4f650 - 
+Commit: 845384ad3e3f985c9acd4356ce1c963f8c633c97 - 3 files changed, 63 insertions(+), 20 deletions(-)
+Commit: abce7509c2e18c739c8a94671ee4c76a8a6606c6 - 3 files changed, 63 insertions(+), 20 deletions(-)
 ```
 LOC-30 - 19172 linhas modificadas
 ```bash
@@ -96,7 +114,11 @@ Commit: 824eedd15146b9a87a4cda782ba407ada819fabd - 6 files changed, 31 insertion
 Commit: 9b249edcd55bf4b4424d2996564fc7e41ceaba89 - 3 files changed, 44 insertions(+)
 Commit: 17e4410d4b44bcc9ca8380e34cbeedda44608ef6 - 5 files changed, 7 insertions(+), 17 deletions(-)
 ```
-LOC-34 - 0 linhas modificadas
+LOC-34 - 14050 linhas modificadas
 ```bash
-
+Commit: 14833670302e63460ec6c96921b86d40d33cd60c - 212 files changed, 3394 insertions(+), 3612 deletions(-)
+Commit: da85e916f9b98a5fe4ccab8bb48333bc7fff0859 - 1 file changed, 7 insertions(+), 7 deletions(-)
+Commit: ead9e2f6bb2039148fd2e0ae1cb72004ee98a4ec - 3 files changed, 83 insertions(+), 61 deletions(-)
+Commit: 0d493fe54bd7b52164fcfb78b398ecc02ff146f6 - 1 file changed, 9 insertions(+), 6 deletions(-)
+Commit: 88715ac81510fa460f40ed33df4443af0747f22c - 210 files changed, 3314 insertions(+), 3557 deletions(-)
 ```
