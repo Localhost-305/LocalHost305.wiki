@@ -1,4 +1,4 @@
-<h2>Total de Tasks: 0, Total de linhas modificadas: 0</h2>
+<h2>Total de Tasks: 3, Total de linhas modificadas: 10.360</h2>
 
 LOC-35 - 0 linhas modificadas
 ```bash
