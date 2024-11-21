@@ -7,7 +7,6 @@
     •  ✅ Requisito 3 - Login via e-mail e senha com segurança
     •  ✅ Requisito 6 - Monitorar os custos associados ao processo seletivo
     •  ✅ Requisito 7 - Taxa de retenção de novos funcionários
-    •  ✅ Requisito 8 - Layout responsivo para acessar via celular
     •  ✅ Requisito 9 - Alterar de forma dinâmica as permissões
     •  ✅ Requisito 10 - Gráficos com previsão de tendências
     •  ✅ Requisito 11 - Exportar em PDF e CSV dos dados no Dashboard
