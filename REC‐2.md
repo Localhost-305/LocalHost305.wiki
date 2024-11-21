@@ -1,4 +1,4 @@
-<h2>Total de Tasks: 3, Total de linhas modificadas: 694</h2>
+<h2>Total de Tasks: 3, Total de linhas modificadas: 854</h2>
 
 - LOC-28 - 140 linhas modificadas
 ```bash
@@ -14,7 +14,8 @@ Commit: 07b3deae14efa0ad5ad4bcac99a11b3af8b39219 - 22 files changed, 94 insertio
 Commit: 0f1f303f7eff434d716af7cca8dd8d9e56cafb29 - 4 files changed, 72 insertions(+), 16 deletions(-)
 Commit: 155dc428ec17d99e253e96076168d655ef678cee - 4 files changed, 72 insertions(+), 16 deletions(-)
 ```
-- LOC-54 - 0 linhas modificadas
+- LOC-54 - 160 linhas modificadas
 ```bash
-
+Commit: 0655da559948a419e5cfa61ac185a512ddab504f - 1 file changed, 50 insertions(+), 30 deletions(-)
+Commit: 5bff12629d87fbc5918e2c38cd537439b13e2e07 - 1 file changed, 50 insertions(+), 30 deletions(-)
 ```
