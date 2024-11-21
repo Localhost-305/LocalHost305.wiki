@@ -1,3 +1,4 @@
+<h2>Total de Tasks: 0, Total de linhas modificadas: 0</h2>
 - LOC-28 - 140 linhas modificadas
 ```bash
 Commit: 7dcfca8a546f267a4a28dcdcdd8aed39bdb3eafd - 1 file changed, 35 insertions(+)
