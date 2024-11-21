@@ -5,8 +5,6 @@
     •  ✅ Requisito 1 - Dashboard para visualizar os indicadores
     •  ✅ Requisito 2 - Importar os dados com excel
     •  ✅ Requisito 3 - Login via e-mail e senha com segurança
-    •  ✅ Requisito 4 – Documentação da API
-    •  ✅ Requisito 5 - Filtrar e segmentar os dados por vaga
     •  ✅ Requisito 6 - Monitorar os custos associados ao processo seletivo
     •  ✅ Requisito 7 - Taxa de retenção de novos funcionários
     •  ✅ Requisito 8 - Layout responsivo para acessar via celular
