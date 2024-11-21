@@ -4,7 +4,6 @@
 - [REC-1](./REC‐1)
 - [REC-2](./REC‐2)
 - [REC-3](./REC‐3)
-- [REC-4](./REC‐4)
 - [REC-5](./REC‐5)
 - [REC-6](./REC‐6)
 - [REC-7](./REC‐7)
