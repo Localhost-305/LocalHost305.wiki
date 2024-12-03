@@ -1,4 +1,3 @@
-# Deploy
 ### Cenário de produção
 Nosso cenário de produção é um ambiente para aplicações, onde vai estar rodando os arquivos executáveis. E tem outro ambiente onde está o banco de dados. Ambos os ambientes são em Windows. Para aplicações temos 3 VMs (virtual machines), uma para o projeto em Java (backend), outra para o React (para o frontend) e o Python (para o ETL).
 
