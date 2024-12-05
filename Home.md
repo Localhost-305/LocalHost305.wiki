@@ -12,5 +12,6 @@
 - [REC-12](./REC‐12)
 - [REC-13](./REC‐13)
 - [TESTES-UNITÁRIOS](./Testes‐Unitários)
+- [TESTE-DE-INTEGRAÇÃO](./Teste-De-Integração)
 - [INTEGRAÇÃO-CONTINUA](./Integração‐Continua)
 - [Deploy](./Deploy)
