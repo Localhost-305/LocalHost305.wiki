@@ -4,12 +4,22 @@
 
 **Desenvolvimento:** Será apresentado como deve ser feito a configuração das ferramentas escolhidas, para que o Arquiteto de Software possa de maneira fácil e eficaz, configurar e implementar seus testes de integração e para que o testador execute. Os testes de integração são agendados para ocorrer quando o desenvolvedor solicita um pull request para a ramificação main.
 
+***
+
 **Organização das Pastas**
 **Estrutura para testes com JUnit:**
 
+back/ test/ java/ integrationtests/ test.java
+
 **Estrutura para testes com JMeter:**
 
+back/ jmeter/ test/ test.jmx
+
 **Estrutura para testes com Jest:**
+
+front/ __test__/ test.jsx
+
+***
 
 **Configuração:** 
 * Back-end: Para o back-end utilizamos o JUnit, um framework de testes para a linguagem Java. Este é amplamente utilizado devido à sua simplicidade e versatilidade. Embora tenha sido projetado originalmente para testes unitários, o JUnit também é eficaz na execução de testes de integração. 
@@ -22,6 +32,9 @@
 3. Execute utilizando o comando: **npm test**.
 
 * Banco de Dados: Para o banco de dados, utilizamos o JMeter que é uma ferramenta desenvolvida originalmente para testar o desempenho das aplicações web, e aqui é útil para avaliar como o banco se comporta sob diferentes níveis de uso simultâneo, identificando gargalos e validando o desempenho.
+1. Instale o Apache JMeter em sua máquina.
+2. Crie um plano de teste no JMeter e salve-o na pasta jmeter/test/ com a extensão .jmx.
+3. Execute utilizando o comando: **jmeter -n -t test.jmx -l results.jtl.**
 
 **Erro:** Em caso de erro na pipeline dos testes de integração, é função do Testador observar e reportar o problema. Em seguida, ele deve comunicar os envolvidos que realizaram a última atualização do sistema que possui a funcionalidade com o defeito. E assim então o(s) desenvolvedor(es) devem identificar a causa raiz e corrigir o problema. Após a correção da funcionalidade, o(s) desenvolvedor(es) devem realizar a alteração no sistema. Assim, os testes de integração são executados novamente. Caso o teste volte a falhar, é necessário executar todo o processo de depuração e correção do código novamente. 
 
