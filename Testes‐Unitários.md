@@ -59,10 +59,7 @@ src
     └── js
         └── components
             └── MyComponent.test.js
-
-
----
-
+```
 ---
 
 ## 5. Exemplo de Teste Unitário com JUnit (Somente JUnit - Lógica Real)
