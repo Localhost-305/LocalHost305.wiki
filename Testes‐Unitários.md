@@ -34,6 +34,7 @@ Para realizar testes unitários eficientes, utilizamos as seguintes ferramentas 
 A estrutura dos testes deve seguir a mesma árvore de diretórios do projeto principal, com os arquivos de teste correspondendo aos pacotes e classes de produção. Isso facilita a organização e localização dos testes.
 
 ### Exemplo de estrutura de diretórios:
+```plaintext
 src
 ├── main
 │   ├── java
@@ -59,6 +60,8 @@ src
         └── components
             └── MyComponent.test.js
 
+
+---
 
 ---
 
