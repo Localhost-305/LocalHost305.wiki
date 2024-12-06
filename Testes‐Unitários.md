@@ -151,9 +151,12 @@ Neste exemplo, add é uma função que soma dois números com uma lógica adicio
 Os testes abordam:
 
 Soma de números válidos: Verificando se a soma de dois números funciona corretamente.
+
 Comportamento especial quando a soma é maior que 10: Caso a soma dos dois números ultrapasse 10, o resultado é o dobro da soma.
+
 Entradas inválidas (números negativos): Validando se a função lança uma exceção quando os números passados são negativos, conforme a lógica da função.
 Soma com zero: Garantindo que a soma de zero com outro número seja tratada corretamente.
+
 Não há dependências externas, e o foco está em validar a lógica da função, sem necessidade de mocks ou outras simulações, já que estamos apenas testando o comportamento esperado da função add em diferentes cenários.
 
 ---
@@ -168,6 +171,7 @@ import org.junit.jupiter.api.extension.ExtendWith;
 import org.mockito.InjectMocks;
 import org.mockito.Mock;
 import org.mockito.junit.jupiter.MockitoExtension;
+
 
 @ExtendWith(MockitoExtension.class)
 public class SomeServiceTest {
@@ -240,9 +244,13 @@ Neste exemplo, usamos o Mockito para simular o comportamento do repositório (So
 Com as melhorias, o código de testes agora cobre diferentes cenários:
 
 Dados válidos retornados pelo repositório.
+
 Dados nulos retornados pelo repositório.
+
 Exceções lançadas pelo repositório.
+
 Verificação do número de interações com o repositório.
+
 Esses testes garantem que o comportamento do serviço seja validado em diversas situações, incluindo condições de erro e situações não ideais. Isso torna os testes mais robustos e prontos para lidar com diferentes casos de uso e falhas potenciais.
 
 ---
