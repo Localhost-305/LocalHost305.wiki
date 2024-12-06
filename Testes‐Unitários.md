@@ -60,7 +60,8 @@ src
         └── components
             └── MyComponent.test.js
 
-# Exemplos de Testes Unitários
+
+---
 
 ## 5. Exemplo de Teste Unitário com JUnit (Somente JUnit - Lógica Real)
 
@@ -156,6 +157,8 @@ Entradas inválidas (números negativos): Validando se a função lança uma exc
 Soma com zero: Garantindo que a soma de zero com outro número seja tratada corretamente.
 Não há dependências externas, e o foco está em validar a lógica da função, sem necessidade de mocks ou outras simulações, já que estamos apenas testando o comportamento esperado da função add em diferentes cenários.
 
+---
+
 ## 6. Exemplo de Teste Unitário Usando Mockito (Testando uma Função Isolada)
 
 Agora, vamos demonstrar o uso de Mockito para isolar a função que está sendo testada, simulando o comportamento de dependências externas, como um repositório ou serviço. Nesse caso, o objetivo é testar o comportamento de uma função sem se preocupar com o comportamento real de suas dependências.
@@ -243,6 +246,8 @@ Exceções lançadas pelo repositório.
 Verificação do número de interações com o repositório.
 Esses testes garantem que o comportamento do serviço seja validado em diversas situações, incluindo condições de erro e situações não ideais. Isso torna os testes mais robustos e prontos para lidar com diferentes casos de uso e falhas potenciais.
 
+---
+
 ## 7. Como Rodar os Testes Unitários
 
 ### No Front-End:
@@ -255,6 +260,9 @@ npm test
 No back-end, os testes podem ser executados usando o Maven, dependendo da configuração do seu projeto. Para rodar os testes no Maven, use o comando:
 
 MVN Test
+
+---
+
 ## 8. Exemplos de Boas Práticas
 
 - **Cobertura de Testes**: Assegure-se de que o código tenha uma boa cobertura de testes, especialmente nas camadas de serviços e controladores.
@@ -273,6 +281,8 @@ void testCreateNewUser_whenValidInput_shouldReturnUser() {
 void testCreateNewUser_whenInvalidInput_shouldThrowException() {
     // Código do teste
 }
+
+---
 
 ## 9. Conclusão
 
